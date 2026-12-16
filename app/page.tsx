@@ -18,7 +18,7 @@ const apps = [
     description: "Mobile World on Pi Network.",
     href: "https://mobileworld.onlypi.me",
     icon: "/apps/mobile-world.jpg",
-    tag: "Marketplace",
+    tag: "Commerce",
   },
   {
     name: "Gold Miner",
