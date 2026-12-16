@@ -14,6 +14,13 @@ const apps = [
     tag: "Marketplace",
   },
   {
+    name: "Mobile World",
+    description: "Mobile World on Pi Network.",
+    href: "https://mobile.onlypi.me",
+    icon: "/apps/mobile-world.jpg",
+    tag: "Marketplace",
+  },
+  {
     name: "Gold Miner",
     description: "A fun mining game built for the Pi Network community.",
     href: "https://goldminer-kappa.vercel.app/",
